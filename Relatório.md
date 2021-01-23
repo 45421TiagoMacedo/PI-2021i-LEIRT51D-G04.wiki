@@ -69,7 +69,7 @@ O pedido HTTP post para mostrar uma lista de jogos de um grupo especifico ordena
 
 O pedido HTTP post para remover um grupo, Remove Group, tem como parâmetros de entrada as credenciais do utilizador, o id do grupo. Se o pedido for efetuado com sucesso remove o grupo. Em caso contrário retorna um de cinco erros possíveis: O primeiro acontece se o utilizador não se encontrar autenticado; O segundo acontece se o utilizador não se encontrar autorizado a remover o grupo; O terceiro acontece se o id especificado do grupo não existir; O quarto acontece se faltar um dos parâmetros de entrada; O último acontece se ocorrer um erro no próprio servidor.  
 
-[](https://www.google.com/url?sa=i&url=https%3A%2F%2Frevistamonet.globo.com%2FFilmes%2Fnoticia%2F2019%2F07%2Fjason-statham-exagera-no-figurino-e-nao-aguenta-calor-em-tapete-vermelho-de-hobbs-shaw.html&psig=AOvVaw2aIVDJ8Tu4WRBXw7vCgB18&ust=1611514779651000&source=images&cd=vfe&ved=0CAIQjRxqFwoTCPjBoMjesu4CFQAAAAAdAAAAABAE)
+https://www.google.com/url?sa=i&url=https%3A%2F%2Frevistamonet.globo.com%2FFilmes%2Fnoticia%2F2019%2F07%2Fjason-statham-exagera-no-figurino-e-nao-aguenta-calor-em-tapete-vermelho-de-hobbs-shaw.html&psig=AOvVaw2aIVDJ8Tu4WRBXw7vCgB18&ust=1611514779651000&source=images&cd=vfe&ved=0CAIQjRxqFwoTCPjBoMjesu4CFQAAAAAdAAAAABAE
 
 
 
