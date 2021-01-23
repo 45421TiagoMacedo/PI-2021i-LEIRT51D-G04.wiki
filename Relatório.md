@@ -23,6 +23,7 @@ Para a opção "List Groups", após selecionada, o utilizador observará que tod
 Para adicionar um jogo ao um grupo, basta pesquisar por este utilizando a função "Search games" e utilizar o botão "Add to group". Alternativamente, pode selecionar a opção de "Popular Games" e adicionar qualquer um dos jogos que apareçam. Depois de selecionada a opção "Add to group", será direcionado para uma página em que serão listados os grupos que existem associados ao utilizador e deverá escolher a qual deseja adicionar o jogo, carrengando no botão "Add" do grupo desejado.
 
 ### **Aviso importante:**
+Deverá ter todas as bibliotecas necessárias instaladas
 Não deverá desligar o servidor antes de efetuar o logout. Se o fizer, ocorrerá um erro e para voltar a utilizar a app deverá desligar o porto 8888.       
 
 
