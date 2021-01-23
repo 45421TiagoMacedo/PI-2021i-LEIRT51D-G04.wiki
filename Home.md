@@ -1,4 +1,4 @@
-Instruções de utilização da aplicação
+****Instruções de utilização da aplicação
 
 É primeiro necessário abrir a consola através do comando cmd na pasta onde estiver guardado o ficheiro covida-server.js.
 
