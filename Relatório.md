@@ -24,6 +24,7 @@ Para adicionar um jogo ao um grupo, basta pesquisar por este utilizando a funç�
 
 ### **Aviso importante:**
 Deverá ter todas as bibliotecas necessárias instaladas.
+
 Não deverá desligar o servidor antes de efetuar o logout. Se o fizer, ocorrerá um erro e para voltar a utilizar a app deverá desligar o porto 8888.       
 
 
