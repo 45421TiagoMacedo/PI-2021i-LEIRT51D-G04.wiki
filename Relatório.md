@@ -22,11 +22,11 @@ Para a opção "List Groups", após selecionada, o utilizador observará que tod
 
 Para adicionar um jogo ao um grupo, basta pesquisar por este utilizando a função "Search games" e utilizar o botão "Add to group". Alternativamente, pode selecionar a opção de "Popular Games" e adicionar qualquer um dos jogos que apareçam. Depois de selecionada a opção "Add to group", será direcionado para uma página em que serão listados os grupos que existem associados ao utilizador e deverá escolher a qual deseja adicionar o jogo, carrengando no botão "Add" do grupo desejado.
 
-**Aviso importante:**
+### **Aviso importante:**
 Não deverá desligar o servidor antes de efetuar o logout. Se o fizer, ocorrerá um erro e para voltar a utilizar a app deverá desligar o porto 8888.       
 
 
-**Descrição da estrutura da aplicação**
+# **Descrição da estrutura da aplicação**
 
 O servidor encontra-se separado em seis componentes: WebUI, WebAPI, services, authorization, storage e uma componente de acesso à database da IGDB.
 A componente de acesso à database da IGDB fornece os jogos pedidos pelo servidor à database da IGDB através de pedidos HTTP, ou seja, atua como mediadora entre o servidor e a database da IGDB.
@@ -41,7 +41,7 @@ A componente de services liga as componentes WebUI e WebAPI às componentes de a
 
 A componente de authorization serve para efetuar o registo dos utilizadores e fazer a verificação das suas credenciais.
 
-**Documentação da API do servidor**
+# **Documentação da API do servidor**
 
 A API armazena todos os pedidos possíveis que possam vir a ser efetuados ao servidor. Começando com o pedido HTTP post de registo: Este tem como parâmetros de entrada o username e a password do utilizador. Se o pedido for efetuado com sucesso, é registado o utilizador. Em caso contrário, retorna um erro.
 
